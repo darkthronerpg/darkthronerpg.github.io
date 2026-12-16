@@ -184,7 +184,10 @@ h1.shine{background:linear-gradient(100deg,#c98f2a 0%,#ffd24d 30%,#fff3c4 45%,#f
 .phone{position:relative;animation:float 6s ease-in-out infinite}
 .phone::after{content:"";position:absolute;inset:-30px;z-index:-1;background:radial-gradient(circle,rgba(255,190,60,.25),transparent 65%);filter:blur(10px)}
 @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
-.screen{position:relative;aspect-ratio:576/1280;border-radius:26px;overflow:hidden}
+.screen{position:relative;aspect-ratio:540/960;border-radius:18px;overflow:hidden}
+.phone.store{padding:0;border:0;background:transparent;border-radius:18px;width:min(380px,84vw)}
+.phone.store img{border-radius:0}
+@media(max-width:860px){.phone.store{width:min(250px,66vw)}}
 .screen img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1s ease;border-radius:0}
 .screen img.on{opacity:1}
 .dots{display:flex;gap:8px;justify-content:center;margin-top:12px}
@@ -262,17 +265,16 @@ h1.shine{background:linear-gradient(100deg,#c98f2a 0%,#ffd24d 30%,#fff3c4 45%,#f
       <p class="lead" data-i="lead">You were summoned to Erashal, a world where the seal on the Demon King Malgarot is cracking. Fight with swipes, read every attack, forge your gear and uncover what the people of Ashal are hiding.</p>
       <div class="cta">
         <a class="btn main" href="https://play.google.com/store/apps/details?id=com.downpourstudio.darkthrone" target="_blank" rel="noopener" data-i="cta_play">Get it on Google Play</a>
-        <a class="btn" id="testerBtn" href="#tester" data-i="cta_tester">Become a tester</a>
       </div>
       <p class="note" data-i="note">Free · Android · iOS coming soon · English, Русский, Українська</p>
     </div>
-    <div><div class="phone"><div class="screen" id="screen">
-        <img class="on" src="assets/shots/battle.jpg" alt="Combat: a black wolf attacks, dodge and block buttons">
-        <img src="assets/shots/hero.jpg" alt="Choose your hero: Warrior, Mage, Gatherer" loading="lazy">
-        <img src="assets/shots/city.jpg" alt="The city of Ashal" loading="lazy">
-        <img src="assets/shots/bag.jpg" alt="Bag and gear" loading="lazy">
-        <img src="assets/shots/forge.jpg" alt="Torin's forge" loading="lazy">
-        <img src="assets/shots/dungeons.jpg" alt="Dungeons" loading="lazy">
+    <div><div class="phone store"><div class="screen" id="screen">
+        <img class="on" src="assets/store/en/01_battle.jpg" alt="Swipe, dodge, block: real-time combat">
+        <img src="assets/store/en/02_hero.jpg" alt="Choose your hero: Warrior, Mage, Gatherer" loading="lazy">
+        <img src="assets/store/en/03_city.jpg" alt="The city of Ashal" loading="lazy">
+        <img src="assets/store/en/04_bag.jpg" alt="Bag and gear" loading="lazy">
+        <img src="assets/store/en/05_forge.jpg" alt="Torin's forge" loading="lazy">
+        <img src="assets/store/en/06_dungeons.jpg" alt="Dungeons" loading="lazy">
       </div></div><div class="dots" id="dots"></div></div>
   </div>
   <div class="scroll-hint" aria-hidden="true"></div>
@@ -332,19 +334,7 @@ h1.shine{background:linear-gradient(100deg,#c98f2a 0%,#ffd24d 30%,#fff3c4 45%,#f
       <p data-i="w2">So a god searched beyond it, and found you. Ashal, the last free city, is waiting.</p>
       <blockquote data-i="w3">"Thousands of souls. Almost all of them went out the moment I showed them what lay ahead. Yours is still burning."</blockquote>
     </div>
-    <img class="shot" src="assets/shots/city.jpg" alt="The city of Ashal: tavern, church, market and gates" loading="lazy" width="576" height="1280">
-  </div>
-</section>
-
-<section id="tester" class="tester">
-  <div class="wrap">
-    <h2 class="reveal" data-i="h_tester">Join the closed test</h2>
-    <div class="rule"><i></i></div>
-    <p data-i="t_d">The game is in closed testing on Google Play. Leave your Google Play email, we add you to the testers, and you play before release and help shape the game.</p>
-    <div class="cta">
-      <a class="btn main" id="testerForm" href="https://docs.google.com/forms/d/e/1FAIpQLSf8FGzAT4jbbQYOfLh4tjMWU34qvw7G5F3yjhBBgVP-SOncPg/viewform" target="_blank" rel="noopener" data-i="cta_tester">Become a tester</a>
-      <a class="btn" href="https://discord.gg/MQnkBZV8D4" target="_blank" rel="noopener">Discord</a>
-    </div>
+    <img class="shot" id="worldShot" src="assets/store/en/03_city.jpg" alt="The city of Ashal: tavern, church, market and gates" loading="lazy" width="576" height="1280">
   </div>
 </section>
 
@@ -368,7 +358,7 @@ h1.shine{background:linear-gradient(100deg,#c98f2a 0%,#ffd24d 30%,#fff3c4 45%,#f
     <h2 class="reveal" data-i="h_faq">FAQ</h2>
     <div class="rule"><i></i></div>
     <details><summary data-i="q1">Is the game free?</summary><p data-i="a1">Yes. Dark Throne is free to download and play.</p></details>
-    <details><summary data-i="q2">Which platforms?</summary><p data-i="a2">Android now (closed test on Google Play). iOS is planned next.</p></details>
+    <details><summary data-i="q2">Which platforms?</summary><p data-i="a2">Android, on Google Play now (early access). iOS is planned next.</p></details>
     <details><summary data-i="q3">Do I need internet?</summary><p data-i="a3">You can play offline. Sign in with Google Play Games to keep your progress in the cloud and restore it on a new phone.</p></details>
     <details><summary data-i="q4">Which languages?</summary><p data-i="a4">English, Russian and Ukrainian. You can switch the language in the settings.</p></details>
     <details><summary data-i="q5">Who makes it?</summary><p data-i="a5">Downpour Studio, a solo indie developer. Follow the devlogs on YouTube and TikTok.</p></details>
@@ -423,7 +413,7 @@ ru: {
   t_d:"Игра в закрытом тесте Google Play. Оставь почту Google Play — мы добавим тебя в тестеры, и ты сыграешь до релиза и поможешь сделать игру лучше.",
   h_community:"Сообщество", h_faq:"Вопросы",
   q1:"Игра бесплатная?", a1:"Да. Dark Throne можно скачать и играть бесплатно.",
-  q2:"На каких платформах?", a2:"Сейчас Android (закрытый тест в Google Play). Следом — iOS.",
+  q2:"На каких платформах?", a2:"Android — уже в Google Play (ранний доступ). Следом — iOS.",
   q3:"Нужен ли интернет?", a3:"Играть можно офлайн. Войди через Google Play Игры — прогресс сохранится в облаке и вернётся на новом телефоне.",
   q4:"Какие языки?", a4:"Русский, английский и украинский. Язык меняется в настройках.",
   q5:"Кто делает игру?", a5:"Downpour Studio — соло-разработчик. Девлоги — на YouTube и в TikTok.",
@@ -457,7 +447,7 @@ uk: {
   t_d:"Гра в закритому тесті Google Play. Залиш пошту Google Play — ми додамо тебе до тестерів, і ти зіграєш до релізу та допоможеш зробити гру кращою.",
   h_community:"Спільнота", h_faq:"Питання",
   q1:"Гра безкоштовна?", a1:"Так. Dark Throne можна завантажити й грати безкоштовно.",
-  q2:"На яких платформах?", a2:"Зараз Android (закритий тест у Google Play). Далі — iOS.",
+  q2:"На яких платформах?", a2:"Android — вже в Google Play (ранній доступ). Далі — iOS.",
   q3:"Чи потрібен інтернет?", a3:"Грати можна офлайн. Увійди через Google Play Ігри — прогрес збережеться в хмарі й повернеться на новому телефоні.",
   q4:"Які мови?", a4:"Українська, англійська та російська. Мову можна змінити в налаштуваннях.",
   q5:"Хто робить гру?", a5:"Downpour Studio — соло-розробник. Девлоги — на YouTube і в TikTok.",
@@ -479,6 +469,8 @@ function setLang(l) {
     if (d[k] != null) el.textContent = d[k];
   });
   document.querySelectorAll(".lang button").forEach(function (b) { b.classList.toggle("on", b.getAttribute("data-lang") === l); });
+  document.querySelectorAll("#screen img").forEach(function (im, k) { if (SHOTS[k]) im.src = "assets/store/" + l + "/" + SHOTS[k] + ".jpg"; });
+  var ws = document.getElementById("worldShot"); if (ws) ws.src = "assets/store/" + l + "/03_city.jpg";
   var g = document.getElementById("gallery");
   g.innerHTML = "";
   SHOTS.forEach(function (s) {
@@ -494,7 +486,6 @@ function setLang(l) {
 document.querySelectorAll(".lang button").forEach(function (b) {
   b.addEventListener("click", function () { setLang(b.getAttribute("data-lang")); });
 });
-document.getElementById("testerForm").href = TESTER_URL;
 
 var saved = null;
 try { saved = localStorage.getItem("dt_lang"); } catch (e) {}
