@@ -106,6 +106,9 @@ h1{font-family:var(--display);font-weight:700;color:var(--gold);font-size:clamp(
 @media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.hero .wrap>div:last-child{order:-1}.phone{width:min(250px,68vw)}.hero{min-height:auto}.scroll-hint{display:none}}
 
 /* ─ секции ─ */
+.trailer{max-width:900px;margin:0 auto;padding:10px;border:1px solid var(--frame-dim);background:linear-gradient(180deg,rgba(204,158,66,.10),rgba(0,0,0,.25));box-shadow:0 18px 60px rgba(0,0,0,.55),0 0 40px rgba(204,120,40,.12)}
+.tframe{position:relative;aspect-ratio:16/9;background:#000}
+.tframe iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 section{padding:80px 0;border-top:1px solid rgba(204,158,66,.18)}
 section.alt{background:linear-gradient(180deg,var(--night2),var(--night))}
 h2{font-family:var(--display);color:var(--gold);text-align:center;font-size:clamp(28px,4vw,42px);letter-spacing:.1em;margin:0 0 10px;text-transform:uppercase}
@@ -243,6 +246,7 @@ h1.shine{background:linear-gradient(100deg,#c98f2a 0%,#ffd24d 30%,#fff3c4 45%,#f
   <div class="wrap">
     <a class="brand" href="#">DARK THRONE</a>
     <nav>
+      <a href="#trailer" data-i="nav_trailer">Trailer</a>
       <a href="#features" data-i="nav_features">Features</a>
       <a href="#screens" data-i="nav_screens">Screenshots</a>
       <a href="#world" data-i="nav_world">World</a>
@@ -262,7 +266,7 @@ h1.shine{background:linear-gradient(100deg,#c98f2a 0%,#ffd24d 30%,#fff3c4 45%,#f
       <div class="kicker" data-i="kicker">Dark fantasy mobile RPG</div>
       <h1 class="shine">DARK THRONE</h1>
       <p class="sub">ISEKAI RPG</p>
-      <p class="lead" data-i="lead">You were summoned to Erashal, a world where the seal on the Demon King Malgarot is cracking. Fight with swipes, read every attack, forge your gear and uncover what the people of Ashal are hiding.</p>
+      <p class="lead" data-i="lead">You were summoned to Erashal, a world where the seal on the Demon King Malgaroth is cracking. Fight with swipes, read every attack, forge your gear and uncover what the people of Ashal are hiding.</p>
       <div class="cta">
         <a class="btn main" href="https://play.google.com/store/apps/details?id=com.downpourstudio.darkthrone" target="_blank" rel="noopener" data-i="cta_play">Get it on Google Play</a>
       </div>
@@ -289,6 +293,16 @@ h1.shine{background:linear-gradient(100deg,#c98f2a 0%,#ffd24d 30%,#fff3c4 45%,#f
     <div><b>0 $</b><span data-i="s_free">to play</span></div>
   </div>
 </div>
+
+<section id="trailer" class="alt">
+  <div class="wrap">
+    <h2 class="reveal" data-i="h_trailer">Official trailer</h2>
+    <div class="rule"><i></i></div>
+    <div class="trailer reveal"><div class="tframe">
+      <iframe src="https://www.youtube-nocookie.com/embed/QBCjOJ39Fp4?rel=0&amp;modestbranding=1" title="Dark Throne — Official Trailer" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+    </div></div>
+  </div>
+</section>
 
 <section id="features">
   <div class="wrap">
@@ -330,7 +344,7 @@ h1.shine{background:linear-gradient(100deg,#c98f2a 0%,#ffd24d 30%,#fff3c4 45%,#f
   <div class="wrap world">
     <div>
       <h2 class="reveal" style="text-align:left" data-i="h_world">The world of Erashal</h2>
-      <p data-i="w1">A thousand years ago five heroes sealed Malgarot, the Demon King. None of them came home. Now the seal is cracking, the forests are full of shadows, and this world no longer gives birth to heroes of its own.</p>
+      <p data-i="w1">A thousand years ago five heroes sealed Malgaroth, the Demon King. None of them came home. Now the seal is cracking, the forests are full of shadows, and this world no longer gives birth to heroes of its own.</p>
       <p data-i="w2">So a god searched beyond it, and found you. Ashal, the last free city, is waiting.</p>
       <blockquote data-i="w3">"Thousands of souls. Almost all of them went out the moment I showed them what lay ahead. Yours is still burning."</blockquote>
     </div>
@@ -388,7 +402,7 @@ var SHOTS = ["01_battle", "02_hero", "03_city", "04_bag", "05_forge", "06_dungeo
 
 var T = {
 ru: {
-  nav_features:"Особенности", nav_screens:"Скриншоты", nav_world:"Мир", nav_community:"Сообщество", nav_faq:"Вопросы",
+  nav_trailer:"Трейлер", h_trailer:"Официальный трейлер", nav_features:"Особенности", nav_screens:"Скриншоты", nav_world:"Мир", nav_community:"Сообщество", nav_faq:"Вопросы",
   kicker:"Мобильная RPG в тёмном фэнтези",
   lead:"Тебя призвали в Эрасхал — мир, где трескается печать Короля Демонов Малгарота. Сражайся свайпами, читай каждую атаку, куй снаряжение и узнай, что скрывают жители Асхала.",
   cta_play:"Скачать в Google Play", cta_tester:"Стать тестером",
@@ -422,7 +436,7 @@ ru: {
   s_items:"вещей", s_classes:"класса", s_paths:"путей", s_dungeons:"данжа", s_free:"бесплатно"
 },
 uk: {
-  nav_features:"Особливості", nav_screens:"Скріншоти", nav_world:"Світ", nav_community:"Спільнота", nav_faq:"Питання",
+  nav_trailer:"Трейлер", h_trailer:"Офіційний трейлер", nav_features:"Особливості", nav_screens:"Скріншоти", nav_world:"Світ", nav_community:"Спільнота", nav_faq:"Питання",
   kicker:"Мобільна RPG у темному фентезі",
   lead:"Тебе викликали в Ерасхал — світ, де тріскається печатка Короля Демонів Малгарота. Бийся свайпами, читай кожну атаку, куй спорядження й дізнайся, що приховують мешканці Асхала.",
   cta_play:"Завантажити в Google Play", cta_tester:"Стати тестером",
