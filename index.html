@@ -46,7 +46,8 @@
     "https://www.tiktok.com/@dark.throne42",
     "https://www.instagram.com/darkthronerpg",
     "https://t.me/DarkThroneRPG",
-    "https://discord.gg/MQnkBZV8D4"
+    "https://discord.gg/MQnkBZV8D4",
+    "https://ko-fi.com/darkthronerpg"
   ]
 }
 </script>
@@ -237,6 +238,14 @@ h1.shine{background:linear-gradient(100deg,#c98f2a 0%,#ffd24d 30%,#fff3c4 45%,#f
 .btn.main span.glint{position:absolute;inset:0;background:linear-gradient(100deg,transparent 30%,rgba(255,255,255,.35) 50%,transparent 70%);transform:translateX(-120%);animation:glint 4.5s ease-in-out infinite}
 @keyframes glint{0%,60%{transform:translateX(-120%)}80%,100%{transform:translateX(120%)}}
 
+/* ═══ v3: поддержка (Ko-fi) ═══ */
+.support{text-align:center;position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 0%,rgba(255,94,91,.10),transparent 60%),var(--night)}
+.support p{max-width:640px;margin:0 auto 26px}
+.support .cta{justify-content:center;margin-top:0}
+.btn.kofi{border-color:var(--gold);background:linear-gradient(#3a2414,#1e140b)}
+.btn.kofi .cup{font-size:20px;line-height:1}
+.support .note{margin-top:16px}
+
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
 </style>
 </head>
@@ -252,6 +261,7 @@ h1.shine{background:linear-gradient(100deg,#c98f2a 0%,#ffd24d 30%,#fff3c4 45%,#f
       <a href="#world" data-i="nav_world">World</a>
       <a href="#community" data-i="nav_community">Community</a>
       <a href="#faq" data-i="nav_faq">FAQ</a>
+      <a href="#support" data-i="nav_support">Support us</a>
     </nav>
     <div class="lang" role="group" aria-label="Language">
       <button data-lang="en">EN</button><button data-lang="ru">RU</button><button data-lang="uk">UA</button>
@@ -367,6 +377,18 @@ h1.shine{background:linear-gradient(100deg,#c98f2a 0%,#ffd24d 30%,#fff3c4 45%,#f
   </div>
 </section>
 
+<section id="support" class="support">
+  <div class="wrap">
+    <h2 class="reveal" data-i="h_support">Support the developer</h2>
+    <div class="rule"><i></i></div>
+    <p class="reveal" data-i="sup_d">Dark Throne is made by one person and stays free, with no pay-to-win. If you enjoy the game, you can buy me a coffee — it keeps the art, music and server subscriptions running and gives me more time for new updates.</p>
+    <div class="cta reveal">
+      <a class="btn kofi" href="https://ko-fi.com/darkthronerpg" target="_blank" rel="noopener"><span class="cup" aria-hidden="true">☕</span><span data-i="cta_kofi">Support on Ko-fi</span></a>
+    </div>
+    <p class="note" data-i="sup_note">A review on Google Play helps just as much — thank you!</p>
+  </div>
+</section>
+
 <section id="faq" class="alt">
   <div class="wrap faq">
     <h2 class="reveal" data-i="h_faq">FAQ</h2>
@@ -376,6 +398,7 @@ h1.shine{background:linear-gradient(100deg,#c98f2a 0%,#ffd24d 30%,#fff3c4 45%,#f
     <details><summary data-i="q3">Do I need internet?</summary><p data-i="a3">You can play offline. Sign in with Google Play Games to keep your progress in the cloud and restore it on a new phone.</p></details>
     <details><summary data-i="q4">Which languages?</summary><p data-i="a4">English, Russian and Ukrainian. You can switch the language in the settings.</p></details>
     <details><summary data-i="q5">Who makes it?</summary><p data-i="a5">Downpour Studio, a solo indie developer. Follow the devlogs on YouTube and TikTok.</p></details>
+    <details><summary data-i="q7">How can I support the game?</summary><p data-i="a7">Play, leave a review on Google Play and tell your friends. If you want to do more, there's a Ko-fi page — every coffee goes into new updates.</p></details>
     <details><summary data-i="q6">I found a bug or lost progress</summary><p data-i="a6">Write to darkthronerpg@gmail.com and include your Player ID (Hero profile → Copy).</p></details>
   </div>
 </section>
@@ -388,6 +411,7 @@ h1.shine{background:linear-gradient(100deg,#c98f2a 0%,#ffd24d 30%,#fff3c4 45%,#f
       <a href="privacy.html" data-i="ft_privacy">Privacy Policy</a>
       <a href="privacy.html#delete" data-i="ft_delete">Delete account</a>
       <a href="mailto:darkthronerpg@gmail.com" data-i="ft_support">Support</a>
+      <a href="https://ko-fi.com/darkthronerpg" target="_blank" rel="noopener">Ko-fi</a>
     </nav>
   </div>
 </footer>
@@ -433,7 +457,11 @@ ru: {
   q5:"Кто делает игру?", a5:"Downpour Studio — соло-разработчик. Девлоги — на YouTube и в TikTok.",
   q6:"Нашёл баг или пропал прогресс", a6:"Напиши на darkthronerpg@gmail.com и укажи свой ID игрока (Профиль героя → Копировать).",
   ft_privacy:"Политика конфиденциальности", ft_delete:"Удалить аккаунт", ft_support:"Поддержка",
-  s_items:"вещей", s_classes:"класса", s_paths:"путей", s_dungeons:"данжа", s_free:"бесплатно"
+  s_items:"вещей", s_classes:"класса", s_paths:"путей", s_dungeons:"данжа", s_free:"бесплатно",
+  nav_support:"Поддержать", h_support:"Поддержать разработчика",
+  sup_d:"Dark Throne делает один человек, и игра остаётся бесплатной и без доната на силу. Если она тебе нравится, можешь угостить меня кофе — это оплачивает подписки на арт, музыку и серверы и даёт больше времени на новые обновления.",
+  cta_kofi:"Поддержать на Ko-fi", sup_note:"Отзыв в Google Play помогает не меньше — спасибо!",
+  q7:"Как поддержать игру?", a7:"Играй, оставь отзыв в Google Play и расскажи друзьям. А если хочется большего — есть страница на Ko-fi, каждый кофе идёт в новые обновления."
 },
 uk: {
   nav_trailer:"Трейлер", h_trailer:"Офіційний трейлер", nav_features:"Особливості", nav_screens:"Скріншоти", nav_world:"Світ", nav_community:"Спільнота", nav_faq:"Питання",
@@ -467,7 +495,11 @@ uk: {
   q5:"Хто робить гру?", a5:"Downpour Studio — соло-розробник. Девлоги — на YouTube і в TikTok.",
   q6:"Знайшов баг або зник прогрес", a6:"Напиши на darkthronerpg@gmail.com і вкажи свій ID гравця (Профіль героя → Копіювати).",
   ft_privacy:"Політика конфіденційності", ft_delete:"Видалити акаунт", ft_support:"Підтримка",
-  s_items:"речей", s_classes:"класи", s_paths:"шляхів", s_dungeons:"данжі", s_free:"безкоштовно"
+  s_items:"речей", s_classes:"класи", s_paths:"шляхів", s_dungeons:"данжі", s_free:"безкоштовно",
+  nav_support:"Підтримати", h_support:"Підтримати розробника",
+  sup_d:"Dark Throne робить одна людина, і гра залишається безкоштовною й без донату на силу. Якщо вона тобі подобається, можеш пригостити мене кавою — це оплачує підписки на арт, музику й сервери та дає більше часу на нові оновлення.",
+  cta_kofi:"Підтримати на Ko-fi", sup_note:"Відгук у Google Play допомагає не менше — дякую!",
+  q7:"Як підтримати гру?", a7:"Грай, залиш відгук у Google Play і розкажи друзям. А якщо хочеться більшого — є сторінка на Ko-fi, кожна кава йде в нові оновлення."
 }};
 
 var EN = {};
